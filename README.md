@@ -1,7 +1,7 @@
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2D5A43&height=220&section=header&text=Siddhartha%20Mohapatra&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=55&descSize=18" />
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2D5A43&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%2B+Next.js+%2B+Node.js;Building+with+MongoDB%2C+MySQL+%26+PostgreSQL;Always+shipping%2C+always+learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2D5A43&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%2B+Next.js+%2B+Node.js;Building+with+Prisma%2C+MySQL+%26+PostgreSQL;Always+shipping%2C+always+learning" alt="Typing SVG" />
 </a>
 <br/>
 
